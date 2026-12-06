@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" fill="none">
+  <defs><linearGradient id="glade" x1="10" y1="10" x2="350" y2="180" gradientUnits="userSpaceOnUse"><stop stop-color="#d9e8d2"/><stop offset="1" stop-color="#f5ebdc"/></linearGradient><linearGradient id="moss" x1="164" y1="50" x2="216" y2="141" gradientUnits="userSpaceOnUse"><stop stop-color="#eff1d8"/><stop offset="1" stop-color="#9fb891"/></linearGradient></defs>
+  <path d="M18 146c35-21 62-20 92 0 28-20 56-18 85 0 32-24 61-21 89 0 24-17 42-17 58 0v22H18v-22Z" fill="url(#glade)"/>
+  <path d="M54 150V65m-18 37 18-26m0 16 21-28m-21 59-20-22m223 49V53m-20 40 20-27m0 17 22-29m-22 59-21-23" stroke="#76906e" stroke-width="9" stroke-linecap="round"/>
+  <path d="M37 78c-1-15 8-26 22-26 2 16-5 27-22 26Zm17-13c5-14 16-18 28-12-5 15-15 20-28 12Zm-18 38c-12-8-14-20-5-30 13 9 16 20 5 30Zm210-34c0-15 10-25 24-24 0 16-8 26-24 24Zm18-10c6-13 18-16 29-9-6 15-17 18-29 9Zm-12 41c-12-9-13-21-3-30 12 10 14 21 3 30Z" fill="#abc29d" stroke="#76906e" stroke-width="2"/>
+  <path d="M153 82c0-20 13-33 32-33s32 13 32 33v33c0 17-11 29-25 29-5 0-10-3-14-8-4 5-9 8-14 8-14 0-25-12-25-29V82c0-9 6-15 14-15Z" fill="url(#moss)" stroke="#6e8066" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M162 58 154 43l17 7m31 8 12-13 1 20" stroke="#6e8066" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="172" cy="91" rx="3" ry="4" fill="#464d42"/><ellipse cx="196" cy="91" rx="3" ry="4" fill="#464d42"/><path d="M177 104c4 4 9 4 13 0" stroke="#9d6e66" stroke-width="3" stroke-linecap="round"/><circle cx="165" cy="101" r="5" fill="#e3aaa0"/><circle cx="204" cy="101" r="5" fill="#e3aaa0"/>
+  <path d="m122 143 8-14 8 14h-16Zm102 3 7-12 8 12h-15Z" fill="#f5e9c7" stroke="#b8a77f" stroke-width="2"/><circle cx="275" cy="126" r="7" fill="#f6dc94"/><path d="M96 150c4-13 11-19 20-19m-7 8c-9-5-12-11-11-17 9 3 14 8 14 15" stroke="#829976" stroke-width="3" stroke-linecap="round"/>
+</svg>
