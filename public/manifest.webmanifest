@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Knit Design Studio",
+  "short_name": "Knit Studio",
+  "description": "編み物の色選びとデザインを楽しむアプリ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ef",
+  "theme_color": "#f7f4ef",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
